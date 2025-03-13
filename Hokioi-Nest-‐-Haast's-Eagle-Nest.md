@@ -10,10 +10,10 @@ If there is no chick in the nest, the comparator output represents the egg state
 | `cracked`            | `3`    |
 
 ## Chick
-| Description           | Output      |
-|-----------------------|-------------|
-| Just hatched          | `4`         |
-| ...                   | `5` to `13` |
-| Almost ready to hatch | `14`        |
-| Ready to hatch        | `15`        |
+| Description              | Output      |
+|--------------------------|-------------|
+| Just hatched             | `4`         |
+| ...                      | `5` to `13` |
+| Almost ready to hatch    | `14`        |
+| Ready to hatch next tick | `15`        |
 
