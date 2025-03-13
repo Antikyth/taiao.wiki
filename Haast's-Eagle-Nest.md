@@ -1,9 +1,10 @@
 # Comparator output
-| Egg stage (`egg`)    | No chick | Chick |
-|----------------------|----------|-------|
-| `none`               | 0        | 8     |
-| `intact`             | 2        | 10\*  |
-| `partially_cracked`  | 4        | 12\*  |
-| `cracked`            | 6        | 14\*  |
+If there is no chick in the nest, the comparator output represents the egg state:
+| Egg stage (`egg`)    | Output |
+|----------------------|--------|
+| `none`               | 0      |
+| `intact`             | 1      |
+| `partially_cracked`  | 2      |
+| `cracked`            | 3      |
 
-_\*not a possible state without cheats_
+If there is a chick in the nest, the comparator output will represent how long the chick has been in the nest, ranging from `4` to `15`, with `15` meaning the chick will be ready to leave the nest in the next tick (if it can).
