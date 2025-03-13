@@ -12,16 +12,20 @@ The back half has no comparator output.
   4. A wētā used as bait
 - The output is `0`-`7` if the trap is not waterlogged (i.e., inactive), `8`-`15` if the trap is waterlogged (i.e., active).
 
-| Bait        | Trapped animal | Not waterlogged | Waterlogged |
-|-------------|----------------|-----------------|-------------|
-| None        | No             | 0               | 8           |
-| Other       | No             | 1               | 9           |
-| Frogspawn   | No             | 2               | 10          |
-| Wētā        | No             | 3               | 11          |
-|             |                |                 |             |
-| None        | Yes            | 4               | 12          |
-| Other\*     | Yes\*          | 5\*             | 13\*        |
-| Frogspawn\* | Yes\*          | 6\*             | 14\*        |
-| Wētā\*      | Yes\*          | 7\*             | 15\*        |
+## Without a trapped animal
+| Bait        | Not waterlogged | Waterlogged |
+|-------------|-----------------|-------------|
+| None        | 0               | 8           |
+| Other       | 1               | 9           |
+| Frogspawn   | 2               | 10          |
+| Wētā        | 3               | 11          |
+
+## With a trapped animal
+| Bait        | Not waterlogged | Waterlogged |
+|-------------|-----------------|-------------|
+| None        | 4               | 12          |
+| Other\*     | 5               | 13          |
+| Frogspawn\* | 6               | 14          |
+| Wētā\*      | 7               | 15          |
 
 _\*not possible naturally_
