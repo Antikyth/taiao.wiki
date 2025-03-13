@@ -1,3 +1,6 @@
+# Inventory
+The front half of the trap is considered an inventory containing its bait, so hoppers, droppers, and similar modded systems can insert and extract bait. For example, hoppers with bait can be placed on top of the front half of the trap to automatically refill bait.
+
 # Comparator output
 The comparator output from the front half is based on the bait inside, whether there is a trapped animal inside, and whether the trap is waterlogged (i.e., active).
 
