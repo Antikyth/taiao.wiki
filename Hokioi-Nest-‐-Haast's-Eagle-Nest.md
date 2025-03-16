@@ -17,6 +17,6 @@ If there is no chick in the nest, the comparator output represents the egg state
 |--------------------------|-------------|
 | Just hatched             | `4`         |
 | ...                      | `5` to `13` |
-| Almost ready to hatch    | `14`        |
-| Ready to hatch next tick | `15`        |
+| Almost ready to leave nest    | `14`        |
+| Ready to leave nest | `15`        |
 
