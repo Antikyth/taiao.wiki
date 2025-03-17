@@ -6,7 +6,7 @@ Animals (only eels in Taiao, but other mods may theoretically add others) are at
   - By default includes wētā (`taiao:weetaa`)
 
 ## Item transfer
-Fabric's item transfer API is used to implement storage functionality for the trap's bait, so hoppers, droppers, and things added by other mods can insert and extract bait. A good use of this is auto-refilling bait after it is used by placing hoppers full of bait on top of the trap.
+Fabric's item transfer API is used to implement storage functionality for the trap's bait, so hoppers, droppers, and things added by other mods can insert, extract, and view the bait. A good use of this is auto-refilling bait after it is used by placing hoppers full of bait on top of the trap.
 
 # Comparator output
 The comparator output from the trap is based on the bait inside, whether there is a trapped animal inside, and whether the trap is waterlogged (i.e., active).
