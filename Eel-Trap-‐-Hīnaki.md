@@ -1,5 +1,12 @@
-# Inventory
-The front half of the trap is considered an inventory containing its bait, so hoppers, droppers, and similar modded systems can insert and extract bait. For example, hoppers with bait can be placed on top of the front half of the trap to automatically refill bait.
+# Bait
+Animals (only eels in Taiao, but other mods may theoretically add others) are attracted to the eel trap/hīnaki regardless of what kind of bait is inside, but only certain items may be put in the trap, dictated by the `taiao:hiinaki_bait` item tag. By default this includes:
+- Items in the `c:foods` tag
+- Frogspawn (`minecraft:frogspawn`)
+- Items in the `c:bugs` tag added by Taiao
+  - By default includes wētā (`taiao:weetaa`)
+
+## Item transfer
+Fabric's item transfer API is used to implement storage functionality for the trap's bait, so hoppers, droppers, and things added by other mods can insert and extract bait. A good use of this is auto-refilling bait after it is used by placing hoppers full of bait on top of the trap.
 
 # Comparator output
 The comparator output from the front half is based on the bait inside, whether there is a trapped animal inside, and whether the trap is waterlogged (i.e., active).
