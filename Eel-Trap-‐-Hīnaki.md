@@ -9,9 +9,7 @@ Animals (only eels in Taiao, but other mods may theoretically add others) are at
 Fabric's item transfer API is used to implement storage functionality for the trap's bait, so hoppers, droppers, and things added by other mods can insert and extract bait. A good use of this is auto-refilling bait after it is used by placing hoppers full of bait on top of the trap.
 
 # Comparator output
-The comparator output from the front half is based on the bait inside, whether there is a trapped animal inside, and whether the trap is waterlogged (i.e., active).
-
-The back half has no comparator output.
+The comparator output from the trap is based on the bait inside, whether there is a trapped animal inside, and whether the trap is waterlogged (i.e., active).
 
 - Outputs `0` to `3` and `8` to `11` mean there is no animal trapped inside
 - Outputs `4` to `7` and `12` to `15` mean there is an animal trapped inside
