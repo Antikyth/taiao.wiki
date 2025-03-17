@@ -5,18 +5,16 @@ Each nest part is considered a block with an inventory which contains its egg, s
 If there is no chick in the nest, the comparator output represents the egg state. If there is a chick in the nest, the comparator output will represent how long the chick has been in the nest, ranging from `4` to `15`, with `15` meaning the chick will be ready to leave the nest in the next tick (if it can).
 
 ## No chick
-| Egg state (`egg`)    | Output |
-|----------------------|--------|
-| `none`               | `0`    |
-| `intact`             | `1`    |
-| `partially_cracked`  | `2`    |
-| `cracked`            | `3`    |
+| `contents`              | Description        | Output       |
+|-------------------------|--------------------|--------------|
+| `empty`                 | No egg or chick    | `0`          |
+| `intact_egg`            | Incubating egg 1/3 | `1`          |
+| `partially_cracked_egg` | Incubating egg 2/3 | `2`          |
+| `cracked_egg`           | Incubating egg 3/3 | `3`          |
 
 ## Chick
-| Description              | Output      |
-|--------------------------|-------------|
-| Just hatched             | `4`         |
-| ...                      | `5` to `13` |
-| Almost ready to leave nest    | `14`        |
-| Ready to leave nest | `15`        |
-
+| `contents` | Description             | Output       |
+|------------|-------------------------|--------------|
+| `chick`    | Just hatched            | `4`          |
+| `chick`    | Growing older           | `5` ... `14` |
+| `chick`    | Ready to leave the nest | `15`         |
