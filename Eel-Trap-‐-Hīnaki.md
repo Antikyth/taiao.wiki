@@ -24,16 +24,16 @@ The comparator output from the trap is based on the bait inside, whether there i
 | Bait                | Not waterlogged | Waterlogged |
 |---------------------|-----------------|-------------|
 | None                | 0               | 8           |
-| Non-bug non-foods   | 1               | 9           |
-| Non-bug foods       | 2               | 10          |
+| Non-bug foods       | 1               | 9           |
+| Non-bug non-foods   | 2               | 10          |
 | `c:bugs`            | 3               | 11          |
 
 ## With a trapped animal
 | Bait                | Not waterlogged | Waterlogged |
 |---------------------|-----------------|-------------|
 | None                | 4               | 12          |
-| Non-bug non-foods\* | 5               | 13          |
-| Non-bug foods\*     | 6               | 14          |
+| Non-bug foods\*     | 5               | 13          |
+| Non-bug non-foods\* | 6               | 14          |
 | `c:bugs`\*          | 7               | 15          |
 
 _\*not possible naturally_
