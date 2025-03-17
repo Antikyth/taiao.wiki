@@ -1,7 +1,7 @@
 The nest for a Hokioi (default name)/Haast's Eagle (name with the English Names built-in resource pack enabled).
 
 # Eggs
-Hokioi/Haast's eagle eggs are incubated while in the nest. Each random tick (for each corner of the nest) there is a 1/25 chance for an egg in that corner to incubate. When the final egg stage is incubated, the egg hatches.
+Hokioi/Haast's eagle eggs are incubated while in the nest. Each random tick for each corner of the nest there is a 1/25 chance for an egg in that corner to incubate. When the final egg stage is incubated, the egg hatches.
 
 | `contents` block state  | Item name                    | Item ID                                    |
 |-------------------------|------------------------------|--------------------------------------------|
